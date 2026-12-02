@@ -125,6 +125,24 @@
         }
       ],
       "source": "Sleeper matchup results"
+    },
+    "12": {
+      "published_at": "2026-12-02T12:49:12+00:00",
+      "stories": [
+        {
+          "title": "THE WEEK’S TOP SCORE",
+          "body": "Evil IT Matt posted 186.94 points in Week 12."
+        },
+        {
+          "title": "PHOTO FINISH",
+          "body": "The Pittstien Files and Golden Showers finished 2.48 points apart (154.34–151.86)."
+        },
+        {
+          "title": "NO MERCY",
+          "body": "The widest margin was 83.34 points: Wake Me Up B4 U Burrow vs. I Chase Brown Ladds."
+        }
+      ],
+      "source": "Sleeper matchup results"
     }
   }
 }
